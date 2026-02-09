@@ -16,6 +16,7 @@ spec:
     spec:
       containers:
         - name: angular
-          image: santhoshcontainerregistry.azurecr.io/angular-frontend:latest
+          image: madhuacr.azurecr.io/angular-frontend:latest
           ports:
             - containerPort: 80
+
